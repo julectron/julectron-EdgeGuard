@@ -35,3 +35,4 @@ Designed for predictive maintenance of electric motors using STM32, FreeRTOS, an
 - [Python Phase Report (Day 1)](docs/python-day1-report.md)
 - [ML Architecture Design](docs/ml-architecture.md)
 - [ML Pipeline Code (Python)](python/ml_pipeline.py)
+- [RTOS Architecture Code](firmware/rtos-architecture.c)
