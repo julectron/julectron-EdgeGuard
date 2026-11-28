@@ -7,7 +7,7 @@ Project Phase: TinyML Architecture Design
 Status: Data loading and validation completed.
 
 Design Philosophy:
-I prefer to design the architecture conceptually (on paper) before implementing it in code. 
+I prefer to design the architecture conceptually (on paper) before implementing it in code.
 
 Current Progress:
 - Essential libraries imported.
@@ -25,6 +25,7 @@ import tensorflow as tf
 
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import LabelEncoder
+
 
 # ==========================================
 # Problem Specifications
