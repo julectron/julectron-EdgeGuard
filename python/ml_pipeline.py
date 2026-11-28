@@ -11,7 +11,7 @@ I prefer to design the architecture conceptually (on paper) before implementing 
 
 Current Progress:
 - Essential libraries imported.
-- Problem defined (Multi-Class Classification).
+- Problem defined (Multi-Class Classification)
 - Input data type and source identified (CWRU Vibration Signals).
 """
 
