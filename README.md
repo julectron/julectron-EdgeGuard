@@ -8,7 +8,7 @@ Designed for predictive maintenance of electric motors using STM32, FreeRTOS, an
 ## Project Status
 - **Phase 0 (completed):** Learning motor vibration signatures & setting up data analysis pipeline.
 - **Upcoming:** Deploying DSP pipeline to hardware.
-- [EDA Outlier Handling Strategy](docs/eda-outlier.md)
+
 ## System Architecture (in progress)
 1. **Sensing:** ADXL345 (Digital 3-axis Accelerometer via SPI)
 2. **Data Transfer:** SPI + DMA
@@ -36,3 +36,4 @@ Designed for predictive maintenance of electric motors using STM32, FreeRTOS, an
 - [ML Architecture Design](docs/ml-architecture.md)
 - [ML Pipeline Code (Python)](python/ml_pipeline.py)
 - [RTOS Architecture Code](firmware/rtos-architecture.c)
+- [EDA Outlier Handling Strategy](docs/eda-outlier.md)
