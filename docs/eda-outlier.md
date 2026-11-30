@@ -17,5 +17,9 @@ To fix this, I came up with my own thresholding idea based on the physical limit
 In fault detection, those huge spikes are the most valuable data we have. Removing them would just make the model blind. 
 
 **Conclusion:** 
-Sometimes, a standard algorithmic step might not fit the project's goals. Here, I chose to keep the data raw to ensure the AI model learns from the true physical behavior of the motor.
-Note: Ignoring this stage does not mean ignoring outliers throughout the entire project.
+Sometimes, a standard algorithmic step might not fit the project's goals. Here, I chose to keep the data raw to ensure the AI model learns from the true physical behavior of the motor
+
+
+⚠️Note: 
+
+Ignoring this stage does not mean ignoring outliers throughout the entire project.
