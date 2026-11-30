@@ -18,3 +18,4 @@ In fault detection, those huge spikes are the most valuable data we have. Removi
 
 **Conclusion:** 
 Sometimes, a standard algorithmic step might not fit the project's goals. Here, I chose to keep the data raw to ensure the AI model learns from the true physical behavior of the motor.
+Note: Ignoring this stage does not mean ignoring outliers throughout the entire project.
