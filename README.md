@@ -37,3 +37,4 @@ Designed for predictive maintenance of electric motors using STM32, FreeRTOS, an
 - [ML Pipeline Code (Python)](python/ml_pipeline.py)
 - [RTOS Architecture Code](firmware/rtos-architecture.c)
 - [EDA Outlier Handling Strategy](docs/eda-outlier.md)
+- [EDA: Missing Values Analysis](docs/eda-missing-values-analysis.md)
