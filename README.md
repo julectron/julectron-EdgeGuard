@@ -38,3 +38,5 @@ Designed for predictive maintenance of electric motors using STM32, FreeRTOS, an
 - [RTOS Architecture Code](firmware/rtos-architecture.c)
 - [EDA Outlier Handling Strategy](docs/eda-outlier.md)
 - [EDA: Missing Values Analysis](docs/eda-missing-values-analysis.md)
+- [Data Visualization Documentation](docs/data-visualization.md)
+- [Data Visualization Code (Python)](python/data_visualization.py)
