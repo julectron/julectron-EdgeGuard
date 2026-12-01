@@ -39,4 +39,4 @@ Designed for predictive maintenance of electric motors using STM32, FreeRTOS, an
 - [EDA Outlier Handling Strategy](docs/eda-outlier.md)
 - [EDA: Missing Values Analysis](docs/eda-missing-values-analysis.md)
 - [Data Visualization Documentation](docs/data-visualization.md)
-- [Data Visualization Code (Python)](python/data_visualization.py)
+- [Data Visualization Code (Python)](python/data-visualization.py)
