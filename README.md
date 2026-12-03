@@ -40,3 +40,4 @@ Designed for predictive maintenance of electric motors using STM32, FreeRTOS, an
 - [EDA: Missing Values Analysis](docs/eda-missing-values-analysis.md)
 - [Data Visualization Documentation](docs/data-visualization.md)
 - [Data Visualization Code (Python)](python/data-visualization.py)
+- [Data Integration Methods](docs/data-integration-methods.md)
