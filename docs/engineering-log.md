@@ -48,7 +48,7 @@ Right now, I still don't know what exactly to do. Which method to choose or whet
 
 This is a real engineering challenge. However, I will eventually solve it. This will be a valuable experience for me, and I hope others can learn from it too.
 
-**Update:** I successfully documented the detailed motor kinematics and the engineering justification for the 1 kHz sampling rate in the `eda-missing-values-analysis.md` file.
+**Update:** I successfully documented the detailed motor kinematics and the engineering justification for the 1 kHz sampling rate in the - [EDA Missing Values Analysis](docs/eda-missing-values-analysis.md) file.
 
 ## Engineering Lesson
 We must remember that encountering problems is a natural part of the design path. Not giving up and continuing forward is the key to success.
