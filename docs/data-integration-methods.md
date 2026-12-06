@@ -13,7 +13,14 @@ The goal was to inspect the data characteristics and select the best method. But
 - My embedded pipeline is designed for **1 kHz**.
 - Moreover, I suspect the ADXL345 sensor (with our current SPI configuration) might not even support sampling at 12 kHz.
 
-Right now, I still don't know what exactly to do. Which method to choose or whether to continue with the current approach is not clear yet. I need more time to analyze and think about it.
+## Conclusion & Current Strategy
+After evaluating the four methods, the integration pipeline will use a combination of them:
+1. **`np.asarray()`**: To load the `.mat` signals into NumPy arrays.
+2. **`ravel()`**: To flatten the signal into a continuous 1D stream.
+3. **`reshape(-1, 128)`**: To segment the continuous stream into windows of 128 samples.
+4. **`astype(np.float32)`**: To ensure compatibility with the TinyML framework.
+
+This approach will be implemented after the Anti-Aliasing filter and the downsampling steps are completed.
 
 This is a real engineering challenge. However, I will eventually solve it. This will be a valuable experience for me, and I hope others can learn from it too.
 
