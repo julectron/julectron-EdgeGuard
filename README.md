@@ -41,3 +41,5 @@ Designed for predictive maintenance of electric motors using STM32, FreeRTOS, an
 - [Data Visualization Documentation](docs/data-visualization.md)
 - [Data Visualization Code (Python)](python/data-visualization.py)
 - [Data Integration Methods](docs/data-integration-methods.md)
+- [Filtering Strategy](docs/filtering-strategy.md)
+- [Anti-Aliasing Filter Code](python/anti_aliasing_filter.py)
