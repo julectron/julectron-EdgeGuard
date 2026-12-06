@@ -2,23 +2,33 @@
 <img width="400" alt="mypic" src="https://github.com/user-attachments/assets/ba7c9747-32a3-4847-a806-ab6905b1f50a" />
 
 ## Overview
-A Real-Time Intelligent Motor Condition Monitoring System with Embedded Anomaly Detection. 
-Designed for predictive maintenance of electric motors using STM32, FreeRTOS, and Edge AI.
+A Real-Time Intelligent Motor Condition Monitoring System with Embedded Anomaly Detection. Designed for predictive maintenance of electric motors using STM32, FreeRTOS, and Edge AI.
 
 ## Project Status
-- **Phase 0 (completed):** Learning motor vibration signatures & setting up data analysis pipeline.
-- **Upcoming:** Deploying DSP pipeline to hardware.
+- **Phase 0 (Completed):** Motor Basics, Data Analysis & DSP Pipeline Design.
+- **Phase 1 (In Progress):** TinyML Model Development (Data Integration, Filtering, Feature Extraction).
+- **Upcoming:** Hardware deployment and final validation.
 
-## System Architecture (in progress)
+## System Architecture (In Progress)
 1. **Sensing:** ADXL345 (Digital 3-axis Accelerometer via SPI)
 2. **Data Transfer:** SPI + DMA
 3. **Processing:** CMSIS-DSP (FFT, Feature Extraction)
 4. **Decision Engine:** Rule-Based (V1.0) -> TinyML (V2.0)
 
 ## Roadmap
-- **Phase 0:** Motor Basics & Data Analysis (completed)
-- **V1.0 (Days 1-40):** Embedded System (DMA, DSP, Rule-based detection)
-- **V2.0 (Days 41-56):** Edge AI (TFLite Micro, INT8 Quantization)
+- **Phase 0:** Motor Basics, DSP Pipeline & Hardware Config (Completed)
+- **Phase 1:** Data Engineering & TinyML Model Training (In Progress)
+- **Phase 2:** Hardware Deployment, Testing & Final V1.0 Release (Upcoming)
+
+## Engineering Challenges & Decisions
+During the project, we encountered a major challenge due to the use of validated, real-world data. The CWRU dataset operates at 12 kHz, while our embedded pipeline is limited to 1 kHz due to sensor hardware constraints.
+
+To solve this, I decided to proceed with V1.0 by bridging the gap between these two frequencies using filtering and downsampling. This approach brings three main benefits:
+1. It allows us to deliver a functional, presentable prototype.
+2. It provides me with a valuable experience full of engineering challenges.
+3. It allows others to learn from this process and makes the project useful to the community.
+
+*(Note: In V1.0, we matched the frequencies using a filter. In future versions, we will achieve a complete hardware-level frequency match.)*
 
 ## Author
 **Morteza Ranjbar** (Founder of Julectron)
