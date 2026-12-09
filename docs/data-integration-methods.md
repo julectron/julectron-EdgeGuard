@@ -1,30 +1,25 @@
-## Day 24: Facing the Train-Serve Skew Challenge
+# Data Integration Strategy
 
-Today, according to the project routine, I was supposed to work on the data formatting and integration phase. I evaluated four main methods for this:
-- `np.asarray()`: Converting to a NumPy array.
-- `reshape()`: Changing the array shape without changing its data.
-- `ravel()`: Flattening the array to one dimension.
-- `astype()`: Changing the data type.
+## Objective
+To integrate and format the CWRU dataset into a unified structure for the upcoming preprocessing and TinyML phases. This phase is critical because the dataset's native sampling rate differs from our embedded hardware.
 
-The goal was to inspect the data characteristics and select the best method. But then, I hit a significant roadblock that I hadn't paid close enough attention to before: 
+## Core Methods Evaluated
+To format the data correctly, I evaluated four main methods:
+1. **`np.asarray()`**: Converts lists or structures into NumPy arrays.
+2. **`reshape()`**: Changes the shape of the array without altering the data.
+3. **`ravel()`**: Flattens a multi-dimensional array into a continuous 1D stream.
+4. **`astype()`**: Casts the array elements to a specific data type.
 
-**The Core Problem:**
-- The CWRU dataset sampling rate is **12 kHz**.
-- My embedded pipeline is designed for **1 kHz**.
-- Moreover, I suspect the ADXL345 sensor (with our current SPI configuration) might not even support sampling at 12 kHz.
+## The Train-Serve Skew Challenge
+While planning the integration, I discovered a significant roadblock: the CWRU dataset is sampled at **12 kHz**, while our embedded pipeline is designed for **1 kHz**. Using raw data directly would cause a frequency mismatch (Train-Serve Skew), confusing the AI model.
 
-## Conclusion & Current Strategy
-After evaluating the four methods, the integration pipeline will use a combination of them:
-1. **`np.asarray()`**: To load the `.mat` signals into NumPy arrays.
+## Final Strategy & Pipeline
+To solve this, the integration pipeline will use a combination of methods after applying the Anti-Aliasing filter and downsampling the data to 1 kHz:
+1. **`np.asarray()`**: To load the `.mat` signals.
 2. **`ravel()`**: To flatten the signal into a continuous 1D stream.
-3. **`reshape(-1, 128)`**: To segment the continuous stream into windows of 128 samples.
+3. **`reshape(-1, 128)`**: To segment the stream into windows of 128 samples.
 4. **`astype(np.float32)`**: To ensure compatibility with the TinyML framework.
 
-This approach will be implemented after the Anti-Aliasing filter and the downsampling steps are completed.
-
-This is a real engineering challenge. However, I will eventually solve it. This will be a valuable experience for me, and I hope others can learn from it too.
-
-**Engineering Lesson:**
-We must remember that encountering problems is a natural part of the design path. Not giving up and continuing forward is the key to success.
-
-Just like right now: I was frustrated and upset, but I accepted that the problem exists, and I am determined to solve it.
+## Implementation
+All the required parameters for this process (File Format, Data Key, Source/Target Sampling Rates, Downsample Factor, Window Size, Step Size, Data Types, and Class Labels) have been defined and documented in the code:
+- [Data Integration Code (Python)](../python/data_integration.py)
