@@ -53,3 +53,4 @@ To solve this, I decided to proceed with V1.0 by bridging the gap between these 
 - [Data Integration Methods](docs/data-integration-methods.md)
 - [Filtering Strategy](docs/filtering-strategy.md)
 - [Anti-Aliasing Filter Code](python/anti_aliasing_filter.py)
+- [Data Integration Code](python/data_integration.py)
