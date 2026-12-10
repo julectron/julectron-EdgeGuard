@@ -6,7 +6,7 @@ A Real-Time Intelligent Motor Condition Monitoring System with Embedded Anomaly 
 
 ## Project Status
 - **Phase 0 (Completed):** Motor Basics, Data Analysis & DSP Pipeline Design.
-- **Phase 1 (In Progress):** TinyML Model Development (Data Integration, Filtering, Feature Extraction).
+- **Phase 1 (In Progress):** TinyML Model Development (Data Integration & Filtering Completed, Moving to Feature Extraction).
 - **Upcoming:** Hardware deployment and final validation.
 
 ## System Architecture (In Progress)
