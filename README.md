@@ -45,7 +45,7 @@ To solve this, I decided to proceed with V1.0 by bridging the gap between these 
 - [Python Phase Report (Day 1)](docs/python-day1-report.md)
 - [ML Architecture Design](docs/ml-architecture.md)
 - [ML Pipeline Code (Python)](python/ml_pipeline.py)
-- [RTOS Architecture Code](firmware/rtos-architecture.c)
+- [RTOS Architecture Code](firmware/firmware/rtos_architecture.c)
 - [EDA Outlier Handling Strategy](docs/eda-outlier.md)
 - [EDA: Missing Values Analysis](docs/eda-missing-values-analysis.md)
 - [Data Visualization Documentation](docs/data-visualization.md)
