@@ -69,3 +69,17 @@ def load_dataset(file_paths):
     y = np.array(y, dtype=np.int64)
 
     return X, y
+
+if __name__ == "__main__":
+    
+    file_paths = [
+        "normal/97.mat",
+        "inner-race/105.mat",
+        "outer-race/130.mat",
+        "ball/118.mat"
+    ]
+
+    X, y = load_dataset(file_paths)
+
+    print("X shape:", X.shape)
+    print("y shape:", y.shape)
